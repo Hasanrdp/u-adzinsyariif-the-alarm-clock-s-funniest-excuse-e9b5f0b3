@@ -8,7 +8,7 @@ Entry for the [make.fun bounty "The Alarm Clock's Funniest Excuse"](https://make
 
 ## The entry
 
-`main.py` writes a single line — the excuse itself, spoken by the clock — to `/output/entry.txt`. The line is at most 100 characters, one line, UTF-8, and deterministic: the program pins the exact expected text, byte count, and SHA-256 of its output and refuses to print anything else.
+`main.py` writes a single line — the excuse itself, spoken by the clock — to `/output/entry.txt`. The line is at most 100 characters, one line, UTF-8, and deterministic: the program pins the exact expected text, byte count, and SHA-256 of its output and refuses to print anything else. The output is the bare line with no trailing newline: 77 characters, 79 bytes (the em-dash is 3 bytes in UTF-8).
 
 ## Run it
 
